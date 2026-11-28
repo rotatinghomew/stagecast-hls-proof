@@ -1,0 +1,9 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-TARGETDURATION:1
+#EXT-X-MEDIA-SEQUENCE:1
+#EXT-X-MAP:URI="/cache/v/init.mp4"
+#EXTINF:1.000000,
+/cache/v/f1.m4s
+#EXTINF:1.000000,
+/cache/v/f2.m4s

@@ -1,0 +1,551 @@
+{
+  "programs": [
+    {
+      "program": "grass-stage",
+      "mainAudio": "a",
+      "mainVideo": "v"
+    }
+  ],
+  "announcements": [
+    {
+      "at": 1,
+      "body": "{\"kind\":\"release\",\"notice\":\"e1-a\",\"program\":\"grass-stage\",\"encodeEpoch\":1,\"track\":\"a\",\"intervalGroup\":\"take-1\",\"timebase\":0,\"mapDigest\":\"0616651e5c8505aa7a01bcdb3461e86ba73cbd07f52130ee57c065c708f2f2e3\",\"segments\":[{\"sequence\":0,\"start\":0,\"duration\":1,\"digest\":\"29d2d8a4a4b975e80d0e7718abab936c5a748dda39f58daa1e0468ddb42e678d\"},{\"sequence\":1,\"start\":1,\"duration\":1,\"digest\":\"68c472da086891e1b64c117070bbd9c99fa31684376c071b424f5811c3ffa671\"},{\"sequence\":2,\"start\":2,\"duration\":1,\"digest\":\"caca8700f8554dee66baf1ada039d140e5f38851381e91809730fbfb35b233c9\"}]}",
+      "signature": "OirU0hQy32YUJghrDZtEk9tTbOEOufG9DQN+yeSqBdR72F8TPHkobspvL5lH4PAQvRSFHP0zKcmMBlNVokReDw=="
+    },
+    {
+      "at": 1,
+      "body": "{\"kind\":\"release\",\"notice\":\"e1-v\",\"program\":\"grass-stage\",\"encodeEpoch\":1,\"track\":\"v\",\"intervalGroup\":\"take-1\",\"timebase\":0,\"mapDigest\":\"2c984ac0226096543fd95b9aff69587330d59bcecfdc14ee72cffe765f94c06e\",\"segments\":[{\"sequence\":0,\"start\":0,\"duration\":1,\"digest\":\"a5d1b412a7aa50f0dd300f6d23e0c9cb6fbc3de7030811c8b27f59da49e78613\"},{\"sequence\":1,\"start\":1,\"duration\":1,\"digest\":\"fd02850e823125bfb37ae024ba3e6c4db94baa177f88d284b898413049aa6d20\"},{\"sequence\":2,\"start\":2,\"duration\":1,\"digest\":\"1a0232b508c007fb837dada3061254d36c34637340f2b6d1c35a9f8f076c2e1f\"}]}",
+      "signature": "HJ2Y/SqlGlqnTNahP5g+ZR/uu9LMAccFwBKRan3/6H49+iro6p/rqqf7dVSw4riyClkLri7W/HEDzqdlcxt3Bg=="
+    },
+    {
+      "at": 5,
+      "body": "{\"kind\":\"withdraw\",\"program\":\"grass-stage\",\"notice\":\"e1-a\",\"actionId\":\"w1-a\",\"from\":1,\"until\":2}",
+      "signature": "0HiJFSMDl0lFsy6CqYKGB/wfscckThoplVLMiAjCdqdWsJbth/3jK/mTHV7/SWkYZqBYl8MDruYatoC57aykCg=="
+    },
+    {
+      "at": 5,
+      "body": "{\"kind\":\"withdraw\",\"program\":\"grass-stage\",\"notice\":\"e1-v\",\"actionId\":\"w1-v\",\"from\":1,\"until\":2}",
+      "signature": "N8wMxiIMHJjtwFDiqn2W+dZB851wxulX+fBCiqnR3ZsBD+9UxyzTKRFukkmbIko52KNlEjukBwK+Xqt4QRKqDA=="
+    },
+    {
+      "at": 7,
+      "body": "{\"kind\":\"release\",\"notice\":\"e2-a\",\"program\":\"grass-stage\",\"encodeEpoch\":2,\"track\":\"a\",\"intervalGroup\":\"take-2\",\"timebase\":0,\"mapDigest\":\"0616651e5c8505aa7a01bcdb3461e86ba73cbd07f52130ee57c065c708f2f2e3\",\"segments\":[{\"sequence\":0,\"start\":0,\"duration\":1,\"digest\":\"d2cf6a9942b8e64711946f731e130e6cac7ce2a5749697664fb7479fefbf13c1\"},{\"sequence\":1,\"start\":1,\"duration\":1,\"digest\":\"ec4325e1e335cd100ad37bbe9521e4bc8ed8894a7dc92f2a9fe9ce0f69eecf29\"},{\"sequence\":2,\"start\":2,\"duration\":1,\"digest\":\"43cff10f1cae7448160572c74430f4e58c20dcbcb223c90143cfc0f14fed2043\"}]}",
+      "signature": "OutHLujU0iUTSDwT0iw8bboAFW19cL9zd+gmlKU9qHHLCV6nFJZ7Xphev7QAKTkroXuUVHEHHN3iGG9Ltv9yDw=="
+    },
+    {
+      "at": 7,
+      "body": "{\"kind\":\"release\",\"notice\":\"e2-v\",\"program\":\"grass-stage\",\"encodeEpoch\":2,\"track\":\"v\",\"intervalGroup\":\"take-2\",\"timebase\":0,\"mapDigest\":\"7428c57f50042e1d126aae1958c6f822e5af340d442682b5ce8776d66070ee7c\",\"segments\":[{\"sequence\":0,\"start\":0,\"duration\":1,\"digest\":\"6929e9dfcaf258a6f0307913cfb38d1b06f03be2ff74bbafe0c333b8fc5e56c5\"},{\"sequence\":1,\"start\":1,\"duration\":1,\"digest\":\"90ece073f4f73f03514147cf0b0ef81cc64116c1602e5daf61989e2aef65aea7\"},{\"sequence\":2,\"start\":2,\"duration\":1,\"digest\":\"ea09fe939fd4b6bb107f737df979693ad833d3d2fc60b1fe55fd6371abd53f27\"}]}",
+      "signature": "ir8MngcX27n0Ce53qCl3t4Ym4l9hpD5jksOoYM/93p1x1DK7QkKt4nmbMcopFK9VEj5ThmEBPdqc3KLPy79VAg=="
+    }
+  ],
+  "resources": [
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/a.m3u8",
+      "file": "plain-drift-a.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/cache/a/f0.m4s",
+      "file": "e1-a-f0.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/cache/a/f1.m4s",
+      "file": "e1-a-f1.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/cache/a/f2.m4s",
+      "file": "e1-a-f2.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/cache/a/init.mp4",
+      "file": "e1-a-init.mp4",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/cache/v/f1.m4s",
+      "file": "e2-v-f1.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/cache/v/f2.m4s",
+      "file": "e1-v-f2.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/cache/v/init.mp4",
+      "file": "e1-v-init.mp4",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/live.m3u8",
+      "file": "plain-drift-live.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "plain",
+      "view": "drift",
+      "path": "/v.m3u8",
+      "file": "plain-drift-v.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "plain",
+      "view": "restarted",
+      "path": "/a.m3u8",
+      "file": "plain-restarted-a.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "plain",
+      "view": "restarted",
+      "path": "/cache/a/f0.m4s",
+      "file": "e2-a-f0.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "restarted",
+      "path": "/cache/a/init.mp4",
+      "file": "e2-a-init.mp4",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "restarted",
+      "path": "/cache/v/f2.m4s",
+      "file": "e1-v-f2.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "restarted",
+      "path": "/cache/v/init.mp4",
+      "file": "e1-v-init.mp4",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "restarted",
+      "path": "/live.m3u8",
+      "file": "plain-restarted-live.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "plain",
+      "view": "restarted",
+      "path": "/v.m3u8",
+      "file": "plain-restarted-v.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "plain",
+      "view": "start",
+      "path": "/a.m3u8",
+      "file": "plain-start-a.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "plain",
+      "view": "start",
+      "path": "/cache/a/f0.m4s",
+      "file": "e1-a-f0.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "start",
+      "path": "/cache/a/f1.m4s",
+      "file": "e1-a-f1.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "start",
+      "path": "/cache/a/init.mp4",
+      "file": "e1-a-init.mp4",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "start",
+      "path": "/cache/v/f0.m4s",
+      "file": "e1-v-f0.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "start",
+      "path": "/cache/v/init.mp4",
+      "file": "e1-v-init.mp4",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "plain",
+      "view": "start",
+      "path": "/live.m3u8",
+      "file": "plain-start-live.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "plain",
+      "view": "start",
+      "path": "/v.m3u8",
+      "file": "plain-start-v.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/a.m3u8",
+      "file": "ridge-drift-a.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/a/f1.m4s",
+      "file": "e1-a-f1.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/a/f2.m4s",
+      "file": "e1-a-f2.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/a/init.mp4",
+      "file": "e1-a-init.mp4",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/live.m3u8",
+      "file": "ridge-drift-live.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/v.m3u8",
+      "file": "ridge-drift-v.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/v/f1.m4s",
+      "file": "e1-v-f1.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/v/f2.m4s",
+      "file": "e1-v-f2.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "drift",
+      "path": "/v/init.mp4",
+      "file": "e1-v-init.mp4",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/a.m3u8",
+      "file": "ridge-restarted-a.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/a/f0.m4s",
+      "file": "e2-a-f0.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/a/f1.m4s",
+      "file": "e2-a-f1.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/a/f2.m4s",
+      "file": "e2-a-f2.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/a/init.mp4",
+      "file": "e2-a-init.mp4",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/live.m3u8",
+      "file": "ridge-restarted-live.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/v.m3u8",
+      "file": "ridge-restarted-v.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/v/f0.m4s",
+      "file": "e2-v-f0.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/v/f1.m4s",
+      "file": "e2-v-f1.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/v/f2.m4s",
+      "file": "e2-v-f2.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "restarted",
+      "path": "/v/init.mp4",
+      "file": "e2-v-init.mp4",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/a.m3u8",
+      "file": "ridge-start-a.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/a/f0.m4s",
+      "file": "e1-a-f0.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/a/f1.m4s",
+      "file": "e1-a-f1.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/a/f2.m4s",
+      "file": "e1-a-f2.m4s",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/a/init.mp4",
+      "file": "e1-a-init.mp4",
+      "mime": "audio/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/live.m3u8",
+      "file": "ridge-start-live.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/v.m3u8",
+      "file": "ridge-start-v.m3u8",
+      "mime": "application/vnd.apple.mpegurl"
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/v/f0.m4s",
+      "file": "e1-v-f0.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/v/f1.m4s",
+      "file": "e1-v-f1.m4s",
+      "mime": "video/mp4",
+      "hold": true
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/v/f2.m4s",
+      "file": "e1-v-f2.m4s",
+      "mime": "video/mp4",
+      "hold": false
+    },
+    {
+      "peer": "ridge",
+      "view": "start",
+      "path": "/v/init.mp4",
+      "file": "e1-v-init.mp4",
+      "mime": "video/mp4",
+      "hold": false
+    }
+  ],
+  "playbackObservations": [
+    {
+      "at": 2,
+      "action": "read-list",
+      "viewer": "foyer",
+      "view": "start",
+      "readId": "p1",
+      "resource": "/v.m3u8"
+    },
+    {
+      "at": 3,
+      "action": "read-list",
+      "viewer": "plaza",
+      "view": "drift",
+      "readId": "p2",
+      "resource": "/a.m3u8"
+    },
+    {
+      "at": 4,
+      "action": "start-read",
+      "viewer": "foyer",
+      "view": "start",
+      "readId": "slow",
+      "resource": "/v/f1.m4s"
+    },
+    {
+      "at": 6,
+      "action": "end-read",
+      "viewer": "foyer",
+      "view": "start",
+      "readId": "slow",
+      "resource": "/v/f1.m4s"
+    },
+    {
+      "at": 7,
+      "action": "read-list",
+      "viewer": "plaza",
+      "view": "restarted",
+      "readId": "p3",
+      "resource": "/a.m3u8"
+    },
+    {
+      "at": 8,
+      "action": "read",
+      "viewer": "foyer",
+      "view": "start",
+      "readId": "old-map",
+      "resource": "/v/init.mp4"
+    }
+  ],
+  "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA4e5WGblgp0Frlx96ypQjMrWZSxa+DYGTP5qW5TvNzSk=\n-----END PUBLIC KEY-----\n",
+  "mirrorViews": [
+    {
+      "at": 0,
+      "peer": "ridge",
+      "view": "start"
+    },
+    {
+      "at": 0,
+      "peer": "plain",
+      "view": "start"
+    },
+    {
+      "at": 3,
+      "peer": "plain",
+      "view": "drift"
+    },
+    {
+      "at": 7,
+      "peer": "ridge",
+      "view": "restarted"
+    },
+    {
+      "at": 7,
+      "peer": "plain",
+      "view": "restarted"
+    }
+  ]
+}
